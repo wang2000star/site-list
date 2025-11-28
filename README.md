@@ -8,3 +8,5 @@ https://linux.do/
 
 https://github.com/sansan0/TrendRadar
 
+https://www.linuxcool.com/
+
